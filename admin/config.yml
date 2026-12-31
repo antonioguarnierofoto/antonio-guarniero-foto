@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: NOME_UTENTE_GITHUB/antonio-guarniero-foto
+    repo: antonioguarnierofoto/antonio-guarniero-foto
   branch: main
 locale: it
 media_folder: assets/uploads
