@@ -1,0 +1,29 @@
+backend:
+  name: github
+  repo: NOME_UTENTE_GITHUB/antonio-guarniero-foto
+  branch: main
+locale: it
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+  - name: eventi
+    label: Gallerie eventi
+    folder: gallerie
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: json
+    format: json
+    fields:
+      - {label: Nome evento, name: title, widget: string}
+      - {label: Data, name: date, widget: datetime, date_format: DD/MM/YYYY, time_format: false, format: YYYY-MM-DD}
+      - {label: Autodromo, name: location, widget: string}
+      - {label: Copertina, name: cover, widget: image}
+      - {label: Descrizione, name: description, widget: text, required: false}
+      - {label: Descrizione inglese, name: description_en, widget: text, required: false}
+      - label: Fotografie
+        name: photos
+        widget: list
+        min: 1
+        fields:
+          - {label: Foto, name: image, widget: image}
+          - {label: Didascalia, name: caption, widget: string, required: false}

@@ -1,0 +1,8 @@
+CONFIGURAZIONE INIZIALE
+1. Crea un repository GitHub (branch main), carica il contenuto della cartella.
+2. In admin/config.yml sostituisci NOME_UTENTE_GITHUB/antonio-guarniero-foto con il nome effettivo del repository.
+3. In Netlify importa il progetto da GitHub (non usare Drop per questa versione). Il file netlify.toml configura la build.
+4. Configura OAuth GitHub per Decap CMS tramite il provider OAuth di Netlify, se disponibile sul tuo account. Crea una OAuth App su GitHub con callback https://api.netlify.com/auth/done e inserisci ID e secret nelle impostazioni OAuth del sito Netlify. Non inserire il secret nei file pubblici. Se il provider non è disponibile occorre un servizio OAuth compatibile separato.
+5. Apri /admin/ sul sito pubblicato e accedi con GitHub. Crea una galleria e pubblicala. Netlify ricostruirà il sito dopo il commit.
+Documentazione: https://decapcms.org/docs/github-backend/
+La configurazione e il login online non sono stati verificati su un account reale.
