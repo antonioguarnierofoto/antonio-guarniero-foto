@@ -20,10 +20,17 @@ collections:
       - {label: Copertina, name: cover, widget: image}
       - {label: Descrizione, name: description, widget: text, required: false}
       - {label: Descrizione inglese, name: description_en, widget: text, required: false}
+      - label: Cartella fotografie
+        name: photo_folder
+        widget: string
+        required: false
+        hint: "Esempio: assets/uploads/lotus-cup"
       - label: Fotografie
         name: photos
         widget: list
-        min: 1
+        required: false
+        min: 0
         fields:
           - {label: Foto, name: image, widget: image}
           - {label: Didascalia, name: caption, widget: string, required: false}
+ 
